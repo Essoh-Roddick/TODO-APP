@@ -55,6 +55,20 @@ header h1:hover {
     margin-bottom: -35px;
 }
 
+
+.divBody {
+    box-sizing: border-box;
+    padding: 20px 10px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
 .historyLink {
     display: flex;
     justify-content: flex-end;
@@ -69,22 +83,11 @@ header h1:hover {
     background-color: #e4dede;
     margin: 5px 5px 10px;
     padding: 5px;
+    transition: background-color 0.3s ease;
 }
 
 .history:hover {
     background-color: #a5a6a8;
-}
-
-.divBody {
-    padding: 20px 10px;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    justify-content: center;
-    width: 100%;
-    font-family: Arial, Helvetica, sans-serif;
 }
 
 .todoContainer {
@@ -120,9 +123,10 @@ header h1:hover {
     border-radius: 20px;
     padding: 5px;
     background-color: rgb(246, 231, 231);
+    transition: transform 0.2s ease ;
 }
 #taskInput:hover {
-    transform: scale(1.00001);  
+    transform: scale(1.0001);  
 }
 
 #addBtn {
@@ -133,10 +137,11 @@ header h1:hover {
     padding: 5px;
     color: white;
     background-color: rgb(50, 115, 53);
+    transition: transform 0.3s ease, background-color 0.2s ease;
 }
 #addBtn:hover {
-    transform: scale(1.1);
-    background-color: rgb(71, 175, 76);
+    transform: scale(1.005);
+    background-color: rgb(71, 171, 76);
 }
 
 #inputAlert {
@@ -151,6 +156,7 @@ header h1:hover {
     padding: 20px;
     border: 1px solid rgb(238, 228, 228);
     border-radius: 10px;
+    transition: transform 1s ease;
     background: linear-gradient(
       135deg, 
     #a5a6a8 0%,    /* starts with this at the top */
@@ -189,6 +195,7 @@ header h1:hover {
 
 #progress {
     height: 100%;
+    transition: width 1s ease;
     background-color: rgb(54, 135, 241);
 }
 #progressCount {
@@ -224,6 +231,7 @@ header h1:hover {
     border-bottom: 3px solid rgb(220, 215, 215);
     border-radius: 5px;
     gap: 10px;
+    transition: transform 0.3s ease;
 }
 
 .todoItem:hover {
@@ -245,6 +253,7 @@ header h1:hover {
     cursor: pointer;
     border: 2px solid;
     border-radius: 50%;
+    transition: background-color 0.3s ease;
 }
 .checkbox:hover {
     background-color: rgb(83, 250, 83);
@@ -278,6 +287,7 @@ header h1:hover {
     user-select: none;
     transition: background-color 0.2s;
     border-radius: 5px;
+    transition: background-color 0.3s ease;
 }
 
 .editBtn:hover {
@@ -291,6 +301,7 @@ header h1:hover {
     color: white;
     transition: background-color 0.2s;
     border-radius: 5px;
+    transition: background-color 0.3s ease;
 }
 
 .deleteBtn:hover {
@@ -306,10 +317,11 @@ header h1:hover {
     border-radius: 5px;
     justify-self: flex-end;
     font-size: 1.05rem;
+    transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 #clearBtn:hover {
-    transform: scale(1.03);
+    transform: scale(1.02);
     background-color: #bababb;
 }
 

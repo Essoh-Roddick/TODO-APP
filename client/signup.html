@@ -16,7 +16,7 @@
         <main class="authContainer">
             <div class="authCard">
                 <h2>Welcome!</h2>
-                <p>Create an account to get started</p>
+                <p class="subTitle">Create an account to get started.</p>
 
                 <form id="signUpForm" action="submit">
                     <div class="inputGroup">
@@ -39,7 +39,7 @@
                         <label for="password">Password</label>
                         <div class="inputFieldWrapper">
                            <input type="password" name="password" id="password" placeholder="********" required>
-                           <ion-icon name="eye-outline"></ion-icon>
+                           <ion-icon name="eye-outline" class="togglePassword" data-target="password"></ion-icon>
                         </div>
                     </div>
 
@@ -47,7 +47,7 @@
                         <label for="confirmPassword">Confirm Password</label>
                         <div class="inputFieldWrapper">
                             <input type="password" name="confirmPassword" id="confirmPassword" placeholder="********" required>
-                            <ion-icon name="eye-outline"></ion-icon>
+                            <ion-icon name="eye-outline" class="togglePassword" data-target="confirmPassword"></ion-icon>
                         </div>
                     </div> 
 

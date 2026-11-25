@@ -1,0 +1,185 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(254, 254, 254);
+    color: rgb(62, 57, 57); 
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px 10px 40px;
+    background-color: rgb(219, 217, 225);
+    border-bottom: 1px solid  rgb(184, 183, 187) ;
+    flex: 0 0 auto;
+}
+header h1 {
+    width: 120px;
+    border-radius: 40%;
+    margin-bottom: 10px;
+    justify-content: center;
+    background-color: rgb(230, 232, 235);
+    font-family: 'Times New Roman', Times, serif;
+}
+header h1:hover {
+    background-color: rgb(183, 185, 188);   
+}
+
+
+#t1 {
+    margin: 0;
+    color: rgb(1, 48, 48);
+}
+#t2 {
+    margin-left: -10px;
+    color: rgb(54, 135, 241);
+}
+
+.divBody {
+    flex: 1;
+    padding: 0.005em;
+    background: url('images/background2.webp') center center no-repeat;
+    background-size: cover;
+}
+
+.authContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: calc(100vh - 100px);
+    padding: 10px;
+}
+
+.authCard {
+   /* background-color: rgb(255, 255, 255); */
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 1px 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    backdrop-filter: blur(2px);
+}
+
+.authCard h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(104, 87, 149);
+}
+
+.authCard .subTitle {
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(47, 40, 66);
+    font-size: 0.9rem;
+}
+
+.inputGroup {
+    margin-bottom: 20px;
+}
+
+.inputGroup label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: rgb(1, 48, 48);
+}
+.inputFieldWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.inputFieldWrapper input {
+    width: 100%;
+    padding: 10px 35px 10px 10px;
+    border: 1px solid rgb(211, 209, 215);
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.inputFieldWrapper input:focus {
+    outline: none;
+    box-shadow: 0 0 8px rgba(162, 163, 168, 0.5);
+}
+
+.inputFieldWrapper ion-icon {
+    position: absolute;
+    right: 10px;
+    color: rgb(104, 101, 101);
+    pointer-events: none;
+}
+
+.inputFieldWrapper ion-icon.togglePassword {
+    pointer-events: auto;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.inputFieldWrapper ion-icon.togglePassword:hover {
+    color: rgb(15, 18, 20);
+}
+
+.errorMessage {
+    color: #f62424;
+    font-size: 13px;
+    margin-top: -10px;
+    margin-bottom: 15px;
+    min-height: 18px;
+}
+
+.submitBtn {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(104, 87, 149);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.submitBtn:hover {
+    background-color: rgb(80, 66, 120);
+}
+
+.authFooter {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: rgb(41, 37, 72);
+}
+.authFooter a {
+    color: rgb(104, 87, 149);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.authFooter a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    width: 100%;
+    margin: 0;
+    height: auto;
+    padding: 10px;
+    flex: 0 0 auto;
+    text-align: center;
+    background-color: rgb(165, 168, 172);
+}
+
+

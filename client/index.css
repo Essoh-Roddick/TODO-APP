@@ -41,6 +41,16 @@ header h1:hover {
     background-color: rgb(183, 185, 188);   
 }
 
+
+#t1 {
+    margin: 0;
+    color: rgb(1, 48, 48);
+}
+#t2 {
+    margin-left: -10px;
+    color: rgb(54, 135, 241);
+}
+
 #signInLink {
     display: inline-block;
     padding: 10px 15px;
@@ -55,15 +65,6 @@ header h1:hover {
 
 #signInLink:hover{
     background-color: rgb(92, 129, 179);
-}
-
-#t1 {
-    margin: 0;
-    color: rgb(1, 48, 48);
-}
-#t2 {
-    margin-left: -10px;
-    color: rgb(54, 135, 241);
 }
 
 .divBody {

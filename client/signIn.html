@@ -17,7 +17,7 @@
         <main class="authContainer">
             <div class="authCard">
                 <h2>Welcome back!</h2>
-                <p class="titleTop">Sign in to your account</p>
+                <p class="subTitle">Sign in to your account.</p>
 
                 <form id="signInForm" action="submit">
                     <div class="inputGroup">
@@ -32,9 +32,11 @@
                         <label for="password">Password</label>
                         <div class="inputFieldWrapper">
                             <input type="password" name="password" id="password" placeholder="********" required>
-                            <ion-icon name="eye-outline"></ion-icon>
+                            <ion-icon name="eye-outline" class="togglePassword" data-target="password"></ion-icon>
                         </div>
                     </div>
+
+                    <p id="errorMsg" class="errorMessage"></p>
 
                     <button type="submit" class="submitBtn">Sign In</button>
                 </form>
