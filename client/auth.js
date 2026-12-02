@@ -63,7 +63,7 @@ if(signUpForm) {
         confirmInput.addEventListener("input", clearError);
     }
 
-    siginUpForm.addEventListener("submit", (e) => {
+    signUpForm.addEventListener("submit", (e) => {
         e.preventDefault();
 
         const fullNameInput = document.getElementById("fullName");
@@ -74,7 +74,7 @@ if(signUpForm) {
         const password = passwordInput ? passwordInput.value : "";
         const confirmPassword = confirmInput ? confirmInput.value : "";
 
-        if(password !== confirm) {
+        if(password !== confirmPassword) {
             if(errorMsg){
                 errorMsg.textContent = "Passwords do not match. Please verify and try again";
             }

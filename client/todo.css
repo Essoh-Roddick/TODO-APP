@@ -235,7 +235,7 @@ header h1:hover {
 }
 
 .todoItem:hover {
-    transform: scale(1.01);
+    transform: scale(1.005);
 }
 
 .todoCheckText {
@@ -321,7 +321,7 @@ header h1:hover {
 }
 
 #clearBtn:hover {
-    transform: scale(1.02);
+    transform: scale(1.008);
     background-color: #bababb;
 }
 

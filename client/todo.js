@@ -1,5 +1,8 @@
 
-
+const activeSession = localStorage.getItem('2bdone_session');
+if (!activeSession) {
+    window.location.href = "signIn.html";
+}
 
 const addBtn = document.getElementById("addBtn");
 const inputAlert = document.getElementById("inputAlert");
