@@ -326,9 +326,13 @@ header h1:hover {
 }
 
 footer {
-    width: 100%;
-    margin: 0;
+    position: relative;
+
+    font-size: max(1.5vw,0.6rem); 
+    width: auto;
+    color: rgb(60, 58, 58);
     height: auto;
+    box-sizing: border-box;
     padding: 10px;
     flex: 0 0 auto;
     text-align: center;

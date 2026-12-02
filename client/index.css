@@ -59,7 +59,6 @@ header h1:hover {
     text-decoration: none;
     border-radius: 5px;
     transition: background-color 0.3s ease;
-    margin: 5px;
     font-size: 0.8rem;
 }
 
@@ -95,7 +94,7 @@ header h1:hover {
     text-decoration: none;
     border: none;
     border-radius: 5px;
-    transition: background-color 0.3s ease;
+    transition: background-color 2s ease;
 }
 
 #welcomeTodoLink:hover {
